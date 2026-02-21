@@ -1,0 +1,1 @@
+Acme Corp makes high-quality widgets used in manufacturing and logistics. Our widgets integrate with inventory APIs and support barcoded tracking for shipments.

@@ -1,0 +1,1 @@
+Acme Corp also provides a support portal and SLA: responses under priority SLAs are guaranteed within 24 hours. Contact support via support@acme.example or use the portal for ticket creation.
